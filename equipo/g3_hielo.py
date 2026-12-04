@@ -21,7 +21,13 @@ def regla_1(mundo, caso, estado, decision):
     if not mundo.en_linea(destino, caso["salida"]) and quedan < 2:
         return True
     return False
+def regla_2(mundo, caso, estado, decision):
+    """Regla 2: ese deslizamiento frena en un hueco de agua."""
+    _, destino = decision
+    return destino in caso["agua"]
 
+
+REGLAS = [regla_1, regla_2]
 
 REGLAS = [regla_1]          # las reglas que usa el agente; para apagar una, quitenla de esta lista
 
