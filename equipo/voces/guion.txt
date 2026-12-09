@@ -1,32 +1,29 @@
 Guion del narrador. Guarden cada audio en esta carpeta con el nombre indicado (.mp3).
 
 g1_e000.mp3
-    Hola, Pixie. No sabes nada de esta cueva, así que camina. Ya veremos qué pasa cuando se te apague el farol.
+    Pixie, vas a ciegas en el hielo: te deslizas sin frenar hasta chocar y solo entonces revisas qué pasó.
 
-g1_e013.mp3
-    Primer pozo, Pixie. No lo viste venir. Y lo peor: tampoco lo vas a recordar.
+g1_e001.mp3
+    Primer impulso a ciegas: te mueves sin saber aún si el camino te sirve o te hunde.
+
+g1_e010.mp3
+    Llegaste a la meta en este capítulo, pero diste demasiados rodeos sin mirar adelante.
 
 g2_e000.mp3
-    Segunda generación. Ahora preguntas después de cada paso, y si algo falla te devuelves por el hilo.
+    Segunda generación. Ahora revisas tras cada deslizamiento y vuelves atrás cuando algo falla.
 
-g2_e006.mp3
-    Te caíste igual. Pero bien: seguiste el hilo, volviste a donde estabas y probaste otro camino.
+g2_e001.mp3
+    Das el primer deslizamiento con el hilo listo para devolverte si el camino no sirve.
 
-g2_e014.mp3
-    Pixie... ¿otra vez? Tienes hilo, pero no tienes memoria.
+g2_e010.mp3
+    Cierras este capítulo con el hilo, pero todavía pruebas ramas que podrías descartar antes.
 
 g3_e000.mp3
-    Tercera generación. Ahora llevas una libreta: lo que aprendas de la cueva ya no se te olvida.
+    Tercera generación. Antes de cada deslizamiento aplicas tus reglas para evitar caminos sin salida.
 
-g3_e006.mp3
-    Una caída. Anótala, Pixie: ese pozo no lo vuelves a pisar.
+g3_e010.mp3
+    Eso es una poda, Pixie: descartas ese deslizamiento porque no lleva a una solución válida.
 
-g3_e012.mp3
-    ¿Sientes la brisa? Solo te queda una casilla vecina sin revisar. El pozo tiene que estar ahí.
-
-g3_e014.mp3
-    Eso. No diste el paso, y lo supiste sin caer.
-
-g3_e026.mp3
-    Doce pasos, justo el aceite que tenías. Muy bien, Pixie. Ahora sigue buscando, por si hay otro camino.
+g3_e020.mp3
+    Llegas a la salida con menos tropiezos gracias a las reglas que revisaste antes de actuar.
 
